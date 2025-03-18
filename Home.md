@@ -1,1 +1,1 @@
-Welcome to the LibreRemotePlay wiki!
+Here you can learn more about LibreRemotePlay and access guides of use
