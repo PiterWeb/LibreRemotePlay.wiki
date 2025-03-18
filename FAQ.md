@@ -1,4 +1,3 @@
-# FAQ
 Things you may want to know about LibreRemotePlay
 
 ## What is LibreRemotePlay?
