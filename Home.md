@@ -5,4 +5,4 @@ Here you can learn more about LibreRemotePlay and access guides of use
   * [How to use](how-to-use)
 * [FAQ](faq)
 * [Security](security)
-* [Download](download)
+* [Download](https://github.com/PiterWeb/LibreRemotePlay/releases/latest/)
