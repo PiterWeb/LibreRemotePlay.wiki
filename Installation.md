@@ -9,6 +9,30 @@ Download the latest LibreRemotePlay executable and run it. You will be asked to 
 ### Linux
 Download the latest LibreRemotePlay executable and run it. In linux the default browser is also needed and it is recommended to be based in Chromium due to LibreRemotePlay in Firefox can not do some things related to streaming.
 
+#### Execute in Linux
+
+When you run LibreRemotePlay you will need to be sure to:
+
+- Have a compatible default web browser, any chromium based browser up to date should work. (There are known issues with Firefox)
+
+- Your user has read/write permissions for /dev/input/event/* and uinput devices
+    - Example in Debian:
+      ```sh
+      sudo usermod -aG input $USER
+      ```
+- Uinput module enabled
+    - Check if it is loaded:
+      - Example in Debian:
+          ```sh
+          lsmod | grep uinput
+          ```
+    - Load the module:
+      - Example in Debian:
+          ```sh
+          sudo modprobe uinput
+          ```
+
+
 ***
 
 ### Browser
