@@ -1,8 +1,6 @@
-Here you can learn more about LibreRemotePlay and access guides of use
+Welcome to LibreRemotePlay wiki. You can change the wiki language by clicking the link in the sidebar.
 
-* Guides
-  * [Installation & Execution](installation-&-execution)
-  * [How to use](how-to-use)
-* [FAQ](faq)
-* [Security](security)
-* [Download](https://github.com/PiterWeb/LibreRemotePlay/releases/latest/)
+LibreRemotePlay is a Steam Remote Play alternative that focuses in been open source, free (as in freedom) and not relaying in third party services.
+
+Here you can find user guides, FAQ, dev docs, ...
+
