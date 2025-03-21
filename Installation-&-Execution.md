@@ -1,4 +1,4 @@
-How to install the LibreRemotePlayr desktop app.
+How to install the LibreRemotePlay desktop app.
 LibreRemotePlay is easy to install. Just download the latest version for your platform and you are ready to use it.
 
 [Download the latest LibreRemotePlay executable](https://github.com/PiterWeb/LibreRemotePlay/releases/latest/)
