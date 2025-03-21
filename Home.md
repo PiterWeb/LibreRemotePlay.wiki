@@ -1,7 +1,7 @@
 Here you can learn more about LibreRemotePlay and access guides of use
 
 * Guides
-  * [Installation](installation)
+  * [Installation & Execution](installation-&-execution)
   * [How to use](how-to-use)
 * [FAQ](faq)
 * [Security](security)
