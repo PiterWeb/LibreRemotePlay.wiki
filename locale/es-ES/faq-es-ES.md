@@ -19,7 +19,7 @@ Si, puedes. Puedes usar la versión de navegador o la de escritorio para jugar c
 No, LibreRemotePlay  no depende de ningún servicio externo crítico. Solo depende en una serie de servidores STUN que pueden ser remplazados en la configuración.
 
 ## ¿Es seguro?
-Teóricamente si, pero si quieres saber más sobre esto puedes comprobar la [guía de seguridad](security).
+Teóricamente si, pero si quieres saber más sobre esto puedes comprobar la [guía de seguridad](https://github.com/PiterWeb/LibreRemotePlay/wiki/security-es-ES).
 
 ## ¿Necesito cuenta?
 No, no necesitas ninguna cuenta para usar LibreRemotePlay . El software está diseñado para ser lo más simple posible y no depender en servicios externos que puedan ser un problema a futuro. Lo unico que tienes que hacer es decargar la aplicación de escritorio o ir a la versión de navegador y ya estarías listo para usarlo. La parte mala de esto es que necesitas para los códigos de conexión a las otras personas manualmente.
