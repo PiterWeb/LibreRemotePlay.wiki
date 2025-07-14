@@ -13,6 +13,8 @@ Download the latest LibreRemotePlay executable and run it. In linux the default 
 
 When you run LibreRemotePlay you will need to be sure to:
 
+- If you have issues with the gamepad try to run the app with 'sudo' (but this way is not recommended because it causes that the default browser doesn't open automatically).
+
 - Have a compatible default web browser, any chromium based browser up to date should work. (There are known issues with Firefox)
 
 - Your user has read/write permissions for /dev/input/event/* and uinput devices
