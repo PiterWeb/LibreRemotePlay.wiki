@@ -11,4 +11,6 @@
 
 * **[🤔​ How to use](/PiterWeb/LibreRemotePlay/wiki/How-to-use)**
 
+* **[📹 Use with OBS (WHIP)](/PiterWeb/LibreRemotePlay/wiki/Use-with-OBS-(WHIP))**
+
 ## 👷 Developers
