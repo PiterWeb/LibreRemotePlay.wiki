@@ -2,13 +2,13 @@
 
 * **[🏡 Home](/PiterWeb/LibreRemotePlay/wiki/Home)**
 * **[​⬇️​​ Download](/PiterWeb/LibreRemotePlay/releases/latest/)**
-* **[💬 FAQ](/PiterWeb/LibreRemotePlay/wiki/faq)**
-* **[🔐​ Security](/PiterWeb/LibreRemotePlay/wiki/security)**
+* **[💬 FAQ](/PiterWeb/LibreRemotePlay/wiki/FAQ)**
+* **[🔐​ Security](/PiterWeb/LibreRemotePlay/wiki/Security)**
 
 ### ​📚​ Guides
 
-* **[​⚙️ Installation & Execution](/PiterWeb/LibreRemotePlay/wiki/installation-&-execution)**
+* **[​⚙️ Installation & Execution](/PiterWeb/LibreRemotePlay/wiki/Installation-&-Execution)**
 
-* **[🤔​ How to use](/PiterWeb/LibreRemotePlay/wiki/how-to-use)**
+* **[🤔​ How to use](/PiterWeb/LibreRemotePlay/wiki/How-to-use)**
 
 ## 👷 Developers
