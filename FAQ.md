@@ -18,5 +18,8 @@ No, LibreRemotePlay doesn't depend on any critical external service. It only dep
 ## Is it safe?
 Theoricaly yes, but if you want to know more about this you can check the [security guide](security).
 
+## There are common issues?
+Yes, you can find them in [installation & execution](Installation-&-Execution)
+
 ## I need an acount?
 No, you don't need an account to use LibreRemotePlay. The software is designed to be as simple as possible and not to relay on external services that can be a problem in the future. The only thing you need to do is to download the desktop app or go to the browser version and you are ready to use it. The bad part of this is that you have to pass the connection codes to the other person manually.
