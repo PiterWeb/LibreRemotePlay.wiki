@@ -13,8 +13,6 @@ Download the latest LibreRemotePlay executable and run it. In linux the default 
 
 When you run LibreRemotePlay you will need to be sure to:
 
-- If you have issues with the gamepad try to run the app with 'sudo' (but this way is not recommended because it causes that the default browser doesn't open automatically).
-
 - Have a compatible default web browser, any chromium based browser up to date should work. (Firefox based browsers might have worse performance but you can try them also)
 
 - Your user has read/write permissions for /dev/input/event/* and uinput devices
@@ -33,9 +31,7 @@ When you run LibreRemotePlay you will need to be sure to:
           ```sh
           sudo modprobe uinput
           ```
-#### ⚠️ Common issues in  Linux
-
-- White (blank) window: There are evidences that this might be caused because your system doesn't have gstreamer, try to install to resolve the error. 
+- If you still have issues with the gamepad try to run the app with 'sudo' (but this way is not recommended).
 
 ***
 
